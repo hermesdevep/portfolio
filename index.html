@@ -13,24 +13,25 @@
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-header frame">
-    <a class="monogram" href="./" aria-label="Abraham García Nevado, inicio">AG<span>.</span></a>
+    <a class="brand" href="./" aria-label="Abraham García Nevado, inicio">
+      <img src="favicon.svg" width="36" height="36" alt="">
+      <span>Abraham García Nevado</span>
+    </a>
     <nav aria-label="Principal">
-      <a href="#sobre-mi">Sobre mí</a>
       <a href="#proyecto">Proyecto</a>
+      <a href="#sobre-mi">Sobre mí</a>
     </nav>
   </header>
 
   <main id="contenido" class="frame">
     <section class="hero" aria-labelledby="nombre">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Desarrollo web y aplicaciones</p>
+      <p class="eyebrow">Desarrollo web y aplicaciones</p>
       <h1 id="nombre">Abraham<br>García Nevado<span>.</span></h1>
-      <p class="intro">Me interesa trabajar en proyectos de desarrollo web y aplicaciones, tanto en equipo como por encargo.</p>
-      <a class="button" href="https://github.com/hermesdevep">Ver mi GitHub <span aria-hidden="true">↗</span></a>
-    </section>
-
-    <section id="sobre-mi" class="about section" aria-labelledby="sobre-mi-titulo">
-      <h2 id="sobre-mi-titulo" class="eyebrow">Sobre mí</h2>
-      <p>Me interesa el proceso completo de crear una web, desde ordenar el contenido hasta probar cómo se usa en distintos tamaños de pantalla. Este portfolio es el primer proyecto que preparo para mostrar ese proceso.</p>
+      <p class="intro">Busco oportunidades en desarrollo web y de aplicaciones, tanto en equipo como por encargo.</p>
+      <div class="hero-actions">
+        <a class="button" href="#proyecto">Ver proyecto <span aria-hidden="true">↓</span></a>
+        <a class="profile-link" href="https://github.com/hermesdevep">Mi GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section id="proyecto" class="section project" aria-labelledby="proyecto-titulo">
@@ -38,10 +39,37 @@
       <div class="project-card">
         <div>
           <h2 id="proyecto-titulo">Portfolio personal</h2>
-          <p>Una web de una sola página para presentar mi perfil y reunir mis proyectos. Está hecha con HTML y CSS, con una estructura que puedo ampliar a medida que tenga más trabajos para enseñar.</p>
+          <p>Una sola página para presentar mi perfil y dar a quien me visita un primer proyecto que explorar.</p>
         </div>
         <a class="project-link" href="https://github.com/hermesdevep/portfolio">Ver repositorio <span aria-hidden="true">↗</span></a>
       </div>
+      <div class="project-story">
+        <div class="project-decisions">
+          <h3>De las iniciales al caballo</h3>
+          <p>El primer boceto usaba mis iniciales sobre verde oscuro. Elegí el caballo como símbolo personal y le di una crin en curvas para sugerir movimiento. El terracota del icono pasó a la cabecera y a los enlaces destacados.</p>
+          <h3>Cómo está hecha</h3>
+          <p>La web funciona con HTML y CSS. Los enlaces de la portada llevan directamente al proyecto y a GitHub. Las dos versiones del icono se muestran lado a lado en pantallas amplias y una debajo de la otra en las más pequeñas.</p>
+        </div>
+        <div class="project-comparison">
+          <figure>
+            <div class="mark-preview mark-preview--original">
+              <span class="original-mark" aria-hidden="true">AG</span>
+            </div>
+            <figcaption>Primer boceto · Iniciales sobre verde</figcaption>
+          </figure>
+          <figure>
+            <div class="mark-preview mark-preview--current">
+              <img src="favicon.svg" width="64" height="64" alt="">
+            </div>
+            <figcaption>Versión actual · Caballo en terracota</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="about section" aria-labelledby="sobre-mi-titulo">
+      <h2 id="sobre-mi-titulo" class="eyebrow">Sobre mí</h2>
+      <p>Me interesa el proceso completo de crear una web, desde ordenar el contenido hasta probar cómo se usa en distintos tamaños de pantalla.</p>
     </section>
   </main>
 
